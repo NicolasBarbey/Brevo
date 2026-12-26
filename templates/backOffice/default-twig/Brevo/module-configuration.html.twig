@@ -26,7 +26,7 @@
             {% endfor %}
 
             <div class="d-flex justify-content-end gap-2 mt-3">
-                <a href="/admin/modules" class="btn btn-outline-secondary">{{ 'Cancel'|trans }}</a>
+                <a href="{{ path('admin.module') }}" class="btn btn-outline-secondary">{{ 'Cancel'|trans }}</a>
                 <button type="submit" name="save_mode" value="stay" class="btn btn-primary" data-testid="brevo-config-save">
                     <i class="bi bi-check2" aria-hidden="true"></i> {{ 'Save'|trans }}
                 </button>
